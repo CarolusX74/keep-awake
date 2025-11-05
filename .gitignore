@@ -1,0 +1,50 @@
+# ===============================
+# 🧩 KeepAwake – PensaInfra
+# ===============================
+
+# 🧱 Archivos de compilación y Maven
+/target/
+/out/
+/build/
+/dependency-reduced-pom.xml
+
+# 🧰 Archivos temporales y logs
+*.log
+*.tmp
+*.bak
+*.swp
+*.class
+
+# 🪟 Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ⚙️ Configuración de IDEs
+# IntelliJ / Android Studio
+.idea/
+*.iml
+# VSCode
+.vscode/
+# Eclipse
+.project
+.classpath
+.settings/
+
+# 💾 Backups y cachés locales
+*.orig
+*.rej
+*.cache
+*.bak
+*.old
+
+# 🧍‍♂️ Archivos personales
+*.zip
+*.bat
+*.sh
+
+# ✅ Archivos permitidos (excepciones)
+!dist/KeepAwake.bat
+!dist/KeepAwake.zip
+!dist/README_portable.txt
+!docs/screenshot.png
